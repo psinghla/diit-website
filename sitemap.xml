@@ -12,4 +12,26 @@
   <url><loc>https://diithisar.com/blog/benefits-of-o-level-course.html</loc><priority>0.6</priority></url>
   <url><loc>https://diithisar.com/blog/rise-of-ai-courses.html</loc><priority>0.6</priority></url>
   <url><loc>https://diithisar.com/blog/build-websites-no-coding-ai.html</loc><priority>0.6</priority></url>
+  <!-- courses:start -->
+  <url><loc>https://diithisar.com/courses/o-level.html</loc><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/ccc.html</loc><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/ccc-plus.html</loc><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/bcc.html</loc><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/acc.html</loc><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/ecc.html</loc><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/ai-associate.html</loc><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/data-analysis-associate.html</loc><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/iot-associate.html</loc><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/foundation-ai-technology.html</loc><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/ccaapa.html</loc><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/digital-marketing-ai.html</loc><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/website-development-ai.html</loc><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/office-automation-ai.html</loc><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/tally-basic.html</loc><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/tally-advanced.html</loc><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/python.html</loc><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/c-programming.html</loc><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/cpp-programming.html</loc><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/javascript.html</loc><priority>0.8</priority></url>
+  <!-- courses:end -->
 </urlset>
