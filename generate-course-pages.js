@@ -171,9 +171,10 @@ function feeBlock(c) {
 
 function relatedCard(r) {
   return `<div class="card"><div class="card-pad course-card">
-        <div class="cc-top"><h3>${esc(r.short)}</h3><span class="badge ${r.badge === 'New' ? 'badge-amber' : 'badge-teal'}">${esc(r.badge)}</span></div>
+        <div class="cc-top"><h3><a class="cc-name-link" href="${r.id}.html">${esc(r.short)}</a></h3><span class="badge ${r.badge === 'New' ? 'badge-amber' : 'badge-teal'}">${esc(r.badge)}</span></div>
         <p class="cc-desc">${esc(r.tagline)}</p>
         <div class="cc-meta"><span class="m">${esc(r.duration)}</span><span class="m">${esc(r.level)}</span></div>
+        ${r.feeNow ? `<div class="cc-fee"><span class="now">${rupees(r.feeNow)}</span>${r.feeWas ? `<span class="was">${rupees(r.feeWas)}</span>` : ''}</div>` : `<div class="cc-fee"><span class="tbd">Contact for fees</span></div>`}
         <a class="cc-link" href="${r.id}.html">View ${esc(r.short)} details →</a>
       </div></div>`;
 }

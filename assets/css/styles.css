@@ -403,3 +403,9 @@ section{padding:64px 0}
   .cd-list,.cd-facts{grid-template-columns:1fr}
   .cd-meta div{min-width:0;flex:1 1 40%}
 }
+
+/* Whole course card clickable (stretched link) */
+.course-card{position:relative}
+.course-card .cc-name-link::after{content:"";position:absolute;inset:0;z-index:1}
+.course-card .cc-link{position:relative;z-index:2}
+.card:has(.cc-name-link){cursor:pointer}

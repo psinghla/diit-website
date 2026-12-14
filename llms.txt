@@ -21,16 +21,16 @@
 - [ECC (Expert Computer Course)](https://diithisar.com/courses/ecc.html): 6 Months, ₹9,500. NIELIT's Expert Computer Course: advanced practical IT for office and technical roles.
 
 ### NIELIT · NSQF
-- [Artificial Intelligence Associate (NIELIT NSQF Level 4)](https://diithisar.com/courses/ai-associate.html): 450 Hours. NIELIT's 450-hour NSQF Level 4 course in Python, data science and machine learning, with an on-the-job project.
-- [Data Analysis Associate (NIELIT NSQF Level 4)](https://diithisar.com/courses/data-analysis-associate.html): 450 Hours. NIELIT's 450-hour NSQF Level 4 course in spreadsheets, data handling, visualisation and big data.
-- [Internet of Things (IoT) Associate (NIELIT NSQF Level 4)](https://diithisar.com/courses/iot-associate.html): 450 Hours. NIELIT's 450-hour NSQF Level 4 course in electronics, Arduino, ESP32 and connected devices.
-- [Foundation of Artificial Intelligence Technology (NIELIT NSQF Level 3.5)](https://diithisar.com/courses/foundation-ai-technology.html): 90 Hours. NIELIT's 90-hour NSQF course introducing AI, Python, machine learning, NLP and computer vision.
-- [CCAAPA (Certified Computer Application, Accounting and Publishing Assistant)](https://diithisar.com/courses/ccaapa.html): 360 Hours. NIELIT's 360-hour NSQF course combining office software, accounting with Tally and desktop publishing.
+- [Artificial Intelligence Associate (NIELIT NSQF Level 4)](https://diithisar.com/courses/ai-associate.html): 450 Hours, ₹25,000. NIELIT's 450-hour NSQF Level 4 course in Python, data science and machine learning, with an on-the-job project.
+- [Data Analysis Associate (NIELIT NSQF Level 4)](https://diithisar.com/courses/data-analysis-associate.html): 450 Hours, ₹25,000. NIELIT's 450-hour NSQF Level 4 course in spreadsheets, data handling, visualisation and big data.
+- [Internet of Things (IoT) Associate (NIELIT NSQF Level 4)](https://diithisar.com/courses/iot-associate.html): 450 Hours, ₹25,000. NIELIT's 450-hour NSQF Level 4 course in electronics, Arduino, ESP32 and connected devices.
+- [Foundation of Artificial Intelligence Technology (NIELIT NSQF Level 3.5)](https://diithisar.com/courses/foundation-ai-technology.html): 90 Hours, ₹10,000. NIELIT's 90-hour NSQF course introducing AI, Python, machine learning, NLP and computer vision.
+- [CCAAPA (Certified Computer Application, Accounting and Publishing Assistant)](https://diithisar.com/courses/ccaapa.html): 360 Hours, ₹20,000. NIELIT's 360-hour NSQF course combining office software, accounting with Tally and desktop publishing.
 
 ### AI Skill Course
 - [Digital Marketing with AI](https://diithisar.com/courses/digital-marketing-ai.html): 3 Months, ₹16,000. A three-month, hands-on course in SEO, social media, Meta and Google Ads, with AI tools for content and automation.
-- [Website Development with AI](https://diithisar.com/courses/website-development-ai.html): 45 Days. Design, build and publish professional websites with AI tools, with three real website projects.
-- [Office Automation with AI](https://diithisar.com/courses/office-automation-ai.html): 45 Days. Word, Excel, PowerPoint and email with AI tools: 90 hours, mostly hands-on lab work.
+- [Website Development with AI](https://diithisar.com/courses/website-development-ai.html): 45 Days, ₹8,000. Design, build and publish professional websites with AI tools, with three real website projects.
+- [Office Automation with AI](https://diithisar.com/courses/office-automation-ai.html): 45 Days, ₹12,000. Word, Excel, PowerPoint and email with AI tools: 90 hours, mostly hands-on lab work.
 
 ### Vocational · Tally
 - [Tally Prime Basic](https://diithisar.com/courses/tally-basic.html): 2 Months. Tally Prime fundamentals: accounting, GST and inventory for small businesses.
