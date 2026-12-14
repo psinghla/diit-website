@@ -44,6 +44,8 @@
 
 ## Other pages
 - [All courses](https://diithisar.com/courses.html)
+- [AI Courses in Hisar](https://diithisar.com/ai-course-in-hisar.html)
+- [Data Analysis Courses in Hisar](https://diithisar.com/data-analysis-course-in-hisar.html)
 - [About DIIT](https://diithisar.com/about.html)
 - [AI Internship](https://diithisar.com/internship.html)
 - [Certificate verification](https://diithisar.com/verify.html)

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://diithisar.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://diithisar.com/</loc><lastmod>2026-12-14</lastmod><priority>1.0</priority></url>
   <url><loc>https://diithisar.com/about.html</loc><priority>0.8</priority></url>
-  <url><loc>https://diithisar.com/courses.html</loc><priority>0.9</priority></url>
+  <url><loc>https://diithisar.com/courses.html</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
   <url><loc>https://diithisar.com/internship.html</loc><priority>0.8</priority></url>
   <url><loc>https://diithisar.com/gallery.html</loc><priority>0.6</priority></url>
   <url><loc>https://diithisar.com/blogs.html</loc><priority>0.7</priority></url>
@@ -13,25 +13,27 @@
   <url><loc>https://diithisar.com/blog/rise-of-ai-courses.html</loc><priority>0.6</priority></url>
   <url><loc>https://diithisar.com/blog/build-websites-no-coding-ai.html</loc><priority>0.6</priority></url>
   <!-- courses:start -->
-  <url><loc>https://diithisar.com/courses/o-level.html</loc><priority>0.8</priority></url>
-  <url><loc>https://diithisar.com/courses/ccc.html</loc><priority>0.8</priority></url>
-  <url><loc>https://diithisar.com/courses/ccc-plus.html</loc><priority>0.8</priority></url>
-  <url><loc>https://diithisar.com/courses/bcc.html</loc><priority>0.8</priority></url>
-  <url><loc>https://diithisar.com/courses/acc.html</loc><priority>0.8</priority></url>
-  <url><loc>https://diithisar.com/courses/ecc.html</loc><priority>0.8</priority></url>
-  <url><loc>https://diithisar.com/courses/ai-associate.html</loc><priority>0.8</priority></url>
-  <url><loc>https://diithisar.com/courses/data-analysis-associate.html</loc><priority>0.8</priority></url>
-  <url><loc>https://diithisar.com/courses/iot-associate.html</loc><priority>0.8</priority></url>
-  <url><loc>https://diithisar.com/courses/foundation-ai-technology.html</loc><priority>0.8</priority></url>
-  <url><loc>https://diithisar.com/courses/ccaapa.html</loc><priority>0.8</priority></url>
-  <url><loc>https://diithisar.com/courses/digital-marketing-ai.html</loc><priority>0.8</priority></url>
-  <url><loc>https://diithisar.com/courses/website-development-ai.html</loc><priority>0.8</priority></url>
-  <url><loc>https://diithisar.com/courses/office-automation-ai.html</loc><priority>0.8</priority></url>
-  <url><loc>https://diithisar.com/courses/tally-basic.html</loc><priority>0.8</priority></url>
-  <url><loc>https://diithisar.com/courses/tally-advanced.html</loc><priority>0.8</priority></url>
-  <url><loc>https://diithisar.com/courses/python.html</loc><priority>0.8</priority></url>
-  <url><loc>https://diithisar.com/courses/c-programming.html</loc><priority>0.8</priority></url>
-  <url><loc>https://diithisar.com/courses/cpp-programming.html</loc><priority>0.8</priority></url>
-  <url><loc>https://diithisar.com/courses/javascript.html</loc><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/ai-course-in-hisar.html</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
+  <url><loc>https://diithisar.com/data-analysis-course-in-hisar.html</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
+  <url><loc>https://diithisar.com/courses/o-level.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/ccc.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/ccc-plus.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/bcc.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/acc.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/ecc.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/ai-associate.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/data-analysis-associate.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/iot-associate.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/foundation-ai-technology.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/ccaapa.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/digital-marketing-ai.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/website-development-ai.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/office-automation-ai.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/tally-basic.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/tally-advanced.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/python.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/c-programming.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/cpp-programming.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://diithisar.com/courses/javascript.html</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
   <!-- courses:end -->
 </urlset>
